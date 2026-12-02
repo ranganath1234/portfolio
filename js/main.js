@@ -139,9 +139,9 @@
         ]
       },
       db: {
-        title: 'MySQL on Supabase',
+        title: 'PostgreSQL on Supabase',
         points: [
-          'The Django backend is built on MySQL.',
+          'The Django backend is built on PostgreSQL.',
           'The database is hosted on Supabase, separate from the application server.'
         ]
       },
