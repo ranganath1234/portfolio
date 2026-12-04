@@ -415,9 +415,8 @@ button { font: inherit; color: inherit; }
 .stage__hint { margin: 12px 0 0; font-size: .78rem; color: #7d8ea1; }
 
 /* ---------- Skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-.skill { grid-column: span 2; padding: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; transition: border-color .25s, transform .25s; }
-.skill:nth-child(n + 4) { grid-column: span 3; }
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.skill { padding: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; transition: border-color .25s, transform .25s; }
 .skill:hover { border-color: var(--line-2); transform: translateY(-3px); }
 .skill h3 { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 700; letter-spacing: -.015em; }
 .skill h3::before { content: ''; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); transform: rotate(45deg); }
@@ -520,8 +519,6 @@ button { font: inherit; color: inherit; }
   .pub { grid-template-columns: minmax(0, 1fr); justify-items: start; }
   .book { margin-left: 10px; }
   .skills { grid-template-columns: repeat(2, 1fr); }
-  .skill, .skill:nth-child(n + 4) { grid-column: span 1; }
-  .skill:last-child { grid-column: span 2; }
 }
 
 @media (max-width: 560px) {

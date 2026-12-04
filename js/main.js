@@ -162,7 +162,8 @@
       telegram: {
         title: 'Telegram alerts',
         points: [
-          'Alerts on server health status are sent to Telegram so problems get noticed quickly.'
+          'Every new customer survey response is sent to Telegram.',
+          'Server health alerts go to Telegram too, so problems get noticed quickly.'
         ]
       }
     };
